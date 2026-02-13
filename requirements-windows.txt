@@ -1,0 +1,11 @@
+# Windows-specific requirements for AMD Battery Life Diagnostic Tool
+# Install these AFTER installing requirements.txt
+
+# Windows Management Instrumentation
+wmi==1.5.1
+
+# Windows API access (use latest version)
+pywin32>=305
+
+# COM interface
+comtypes==1.2.0

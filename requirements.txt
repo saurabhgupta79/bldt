@@ -1,0 +1,50 @@
+# AMD Battery Life Diagnostic Tool - Requirements
+# Python 3.9+
+
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+flask-socketio==5.3.5
+
+# System Monitoring (Core)
+psutil==5.9.6
+
+# Windows-specific packages (install separately on Windows)
+# pip install pywin32
+# pip install wmi
+# pip install comtypes
+
+# Data Processing
+pandas==2.2.3
+numpy==2.1.0
+
+# Report Generation
+jinja2==3.1.2
+reportlab==4.0.7
+matplotlib==3.10.5
+plotly==5.18.0
+
+# File Handling
+openpyxl==3.1.2
+python-docx==1.1.0
+
+# Configuration
+pyyaml==6.0.3
+python-dotenv==1.0.0
+
+# Logging
+loguru==0.7.2
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# JSON/Data
+jsonschema==4.20.0
+
+# Date/Time
+python-dateutil==2.8.2
+
+# WebSocket
+python-socketio==5.10.0
+eventlet==0.33.3
